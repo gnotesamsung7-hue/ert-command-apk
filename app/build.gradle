@@ -18,10 +18,11 @@ android {
     signingConfigs {
         release {
             // Same key every build, so updates install without uninstalling.
-            storeFile file('ert-release.jks')
-            storePassword 'ccfcwert2026'
-            keyAlias 'ert'
-            keyPassword 'ccfcwert2026'
+            // The key and passwords come from GitHub Secrets (the workflow puts the key at app/release.jks).
+            storeFile file('release.jks')
+            storePassword System.getenv('KEYSTORE_PASSWORD')
+            keyAlias System.getenv('KEY_ALIAS')
+            keyPassword System.getenv('KEY_PASSWORD')
         }
     }
 
