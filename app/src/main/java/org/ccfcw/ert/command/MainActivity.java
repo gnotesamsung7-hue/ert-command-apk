@@ -35,7 +35,7 @@ public class MainActivity extends Activity {
 
     static final String HOST = "gnotesamsung7-hue.github.io";
     static final String ADMIN_PATH = "/ccf-cw-ert-portal/admin.html";
-    static final String START_URL = "https://" + HOST + ADMIN_PATH + "?code=ccfcw-ert-52952";
+    static final String START_URL = "https://" + HOST + ADMIN_PATH;
     static final int FILE_REQUEST = 7;
 
     static final String OFFLINE_HTML =
